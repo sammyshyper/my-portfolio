@@ -32,10 +32,11 @@ const projectsData: Project[] = [
   },
   {
     id: 3,
-    title: "Orbit - Discord Chat Bot",
-    description: "A Discord bot I made for me and my friends. It serves as a AI-assistant for our channels and has other APIs that provide funny quotes, affirmations, and much more. Taught me how to use APIs. Runs on a Replit VM across 5 servers serving 80+ members",
+    title: "Orbit Chat Bot (Demo vid soon)",
+    description: "A Discord bot I made for me and my friends. It serves as a AI-assistant for our servers. Runs on a Replit VM across 3+ servers serving 60+ members. Now implementing a routing agent orchestration layer for summarization, coding agents, and research; centralizing results to the same channel.",
     technologies: ["Python", "Discord API", "OpenAI API"],
     githubUrl: "https://github.com/SammysHyper/sam_discord_bot",
+    privateRepo: true,
   },
   {
     id: 4,
