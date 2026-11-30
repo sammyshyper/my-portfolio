@@ -27,15 +27,14 @@ const projectsData: Project[] = [
     title: "ShipRole",
     description: "Building a job marketplace with a team of 5, facilitating job seekers and recruiters to find, post, and manage jobs. Full-stack features: geolocation search, skill-based recommendations, authentication, and administration.",
     technologies: ["Django 5.0", "Python", "SQLite", "GitHub Copilot", "SonarQube on GCP"],
-    websiteUrl: "https://group7website.pythonanywhere.com/jobs/37/",
+    websiteUrl: "https://group7website.pythonanywhere.com",
     privateRepo: true,
   },
   {
     id: 3,
     title: "Orbit Chat Bot",
-    description: "A Discord bot I made for me and my friends. It serves as a AI-assistant for our servers. Runs on a Replit VM across 3+ servers serving 60+ members. Now implementing a routing agent orchestration layer for summarization, coding agents, and research; centralizing results to the same channel.",
+    description: "A Discord bot I made for me and my friends. It serves as a AI-assistant for our servers. Runs on a Replit VM across 3+ servers serving 60+ members. Now implementing a routing agent orchestration layer for summarization, coding and research agents",
     technologies: ["Python", "Discord API", "OpenAI API"],
-    githubUrl: "https://github.com/SammysHyper/sam_discord_bot",
     privateRepo: true,
   },
   {
