@@ -25,7 +25,7 @@ const projectsData: Project[] = [
   {
     id: 2,
     title: "Orbit Discord Agent",
-    description: "A Discord bot I made for me and my friends. It serves as a AI-assistant for our servers. Runs on a Replit VM across 3+ servers serving 60+ members. Now implementing a routing agent orchestration layer for summarization, coding and research agents",
+    description: "A Discord bot I made for me and my friends. It serves as a AI-assistant for our servers. Runs on a Replit VM across 3+ servers serving 60+ members. Now implementing a routing agent orchestration layer for summarization, coding and research agents.",
     technologies: ["Python", "Discord API", "OpenAI API"],
     privateRepo: true,
   },
