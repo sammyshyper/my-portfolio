@@ -3,15 +3,15 @@ const experiences = [
 	{
 		organization: "Morgan Stanley",
 		logo: "/logos/morgan-stanley.png",
-		role: "Software Engineering Intern — Enterprise Engineering",
-		team: "E*TRADE Platform Engineering, SpaceX IPO and future IPO observability",
+		role: "Software Engineering Intern — E*TRADE Security Engineering",
+		team: "Built a real-time incident identification platform for the customer login stack during high-volume events including the SpaceX IPO.",
 		dates: "June 2026 — August 2026"
 	},
 	{
 		organization: "GitHub",
 		logo: "/logos/github.png",
 		role: "Support Intern — Enterprise Support Engineering",
-		team: "Support Delivery in Enterprise Support Engineering: GitHub Copilot, Access, Infra, and more",
+		team: "GitHub Copilot, Cloud, Security & Revenue. Solved GitHub enterprise engineering customer tickets and identified opportunities for ticket mitigation within support.",
 		dates: "May 2025 — August 2025"
 	},
 
@@ -53,7 +53,7 @@ const activities = experiences.slice(2);
 
 <section id="experience">
 	<div class="section-heading">
-		<h2>Career</h2>
+		<h2>Work</h2>
 	</div>
 
 	<div class="experience-list">
@@ -78,9 +78,6 @@ const activities = experiences.slice(2);
 		{activities.map((activity) => (
 			<article class="activity-item">
 				<div class="activity-content">
-					{activity.logo && (
-						<img src={activity.logo} alt="" class="org-logo" />
-					)}
 					<div>
 						<p class="organization">{activity.organization}</p>
 						<p class="activity-role">{activity.role}</p>
@@ -93,20 +90,6 @@ const activities = experiences.slice(2);
 		</div>
 	</div>
 
-	<div id="activities">
-		<p class="activities-label">Relevant Coursework</p>
-		<div class="activities-grid">
-			<article class="activity-item">
-				<div class="activity-content">
-					<div>
-						<p class="organization"></p>
-						<p class="activity-role">Data Structures (C++), Program Design, Discrete Structures, Probability & Statistics w/ Calculus, Digital Logic & Design, Analysis of Algorithms (IP), </p>
-					</div>
-				</div>
-			</article>
-		</div>
-	</div>
-
 </section>
 
 <style>
@@ -115,13 +98,14 @@ const activities = experiences.slice(2);
 		width: 100%;
 		margin: 0;
 		background: var(--bg-secondary);
-		padding-bottom: 3rem;
+		padding-top: 2.5rem;
+		padding-bottom: 2rem;
 		padding-left: max(1.5rem, calc((100vw - 1080px) / 2));
 		padding-right: max(1.5rem, calc((100vw - 1080px) / 2));
 	}
 
 	.section-kicker {
-		color: #86c7a3;
+		color: var(--accent);
 		font-size: 0.75rem;
 		font-weight: 700;
 		letter-spacing: 0.12em;
@@ -130,7 +114,7 @@ const activities = experiences.slice(2);
 	}
 
 	.section-heading h2 {
-		margin-bottom: 2.5rem;
+		margin-bottom: 1.5rem;
 	}
 
 	.experience-list {
@@ -165,7 +149,7 @@ const activities = experiences.slice(2);
 	}
 
 	.organization {
-		color: #d7ecdf;
+		color: var(--ink);
 		font-size: 1.02rem;
 		font-weight: 750;
 		letter-spacing: 0.01em;

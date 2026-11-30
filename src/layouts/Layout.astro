@@ -15,23 +15,13 @@ const { title, description = "Computer Science portfolio for Samuel Gonzalez" } 
 		<meta name="viewport" content="width=device-width" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="alternate icon" type="image/x-icon" href="/favicon.ico" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>
 	</head>
 	<body>
-		<nav>
-			<div class="nav-container">
-				<a href="/" class="logo">Samuel Gonzalez</a>
-				<ul class="nav-links">
-					<li><a href="#about">About</a></li>
-					<li><a href="#experience">Experience</a></li>
-					<li><a href="#projects">Projects</a></li>
-					<li><a href="#skills">Skills</a></li>
-					<li><a href="#contact">Connect</a></li>
-				</ul>
-			</div>
-		</nav>
-
 		<main>
 			<slot />
 		</main>
@@ -50,16 +40,22 @@ const { title, description = "Computer Science portfolio for Samuel Gonzalez" } 
 	}
 
 	:root {
-		--ink: #e6f0ea;
-		--text: #d6e1db;
-		--text-light: #a5b8b0;
-		--muted: #81978d;
-		--bg: #0e1e1b;
-		--bg-secondary: #142b26;
-		--surface: #1b3730;
-		--border: #315148;
-		--border-strong: #55776b;
+		--ink: #F6F7F9;
+		--text: #F6F7F9;
+		--text-light: #ABB3BF;
+		--muted: #ABB3BF;
+		--bg: #111418;
+		--bg-secondary: #111418;
+		--surface: #1C2127;
+		--border: #2F343C;
+		--border-strong: #2F343C;
+		--accent: #2D72D2;
 		--shadow: 0 16px 35px rgba(0, 0, 0, 0.22);
+	}
+
+	::selection {
+		background: var(--accent);
+		color: var(--ink);
 	}
 
 	html {
@@ -67,65 +63,11 @@ const { title, description = "Computer Science portfolio for Samuel Gonzalez" } 
 	}
 
 	body {
-		font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+		font-family: 'Inter', system-ui, sans-serif;
 		line-height: 1.6;
 		color: var(--text);
 		background: var(--bg);
 		text-rendering: optimizeLegibility;
-	}
-
-	nav {
-		position: sticky;
-		top: 0;
-		z-index: 100;
-		backdrop-filter: blur(10px);
-		background: rgba(14, 30, 27, 0.88);
-		border-bottom: 1px solid rgba(49, 81, 72, 0.82);
-	}
-
-	.nav-container {
-		max-width: 1080px;
-		margin: 0 auto;
-		padding: 1rem 1.5rem;
-		display: flex;
-		justify-content: space-between;
-		align-items: center;
-		gap: 1.5rem;
-	}
-
-	.logo {
-		color: var(--ink);
-		font-size: 0.95rem;
-		font-weight: 700;
-		letter-spacing: 0.04em;
-		text-transform: uppercase;
-		text-decoration: none;
-		transition: opacity 0.2s ease;
-	}
-
-	.logo:hover {
-		opacity: 0.72;
-	}
-
-	.nav-links {
-		display: flex;
-		gap: 1.25rem;
-		list-style: none;
-		align-items: center;
-		flex-wrap: wrap;
-		justify-content: flex-end;
-	}
-
-	.nav-links a {
-		color: var(--text-light);
-		text-decoration: none;
-		font-size: 0.9rem;
-		font-weight: 600;
-		transition: color 0.2s;
-	}
-
-	.nav-links a:hover {
-		color: var(--ink);
 	}
 
 	main {
@@ -133,10 +75,10 @@ const { title, description = "Computer Science portfolio for Samuel Gonzalez" } 
 	}
 
 	footer {
-		background: #091512;
+		background: #111418;
 		padding: 2rem 1.5rem;
 		text-align: center;
-		border-top: 1px solid #315148;
+		border-top: 1px solid var(--border);
 	}
 
 	footer p {
@@ -147,7 +89,7 @@ const { title, description = "Computer Science portfolio for Samuel Gonzalez" } 
 	section {
 		max-width: 1080px;
 		margin: 0 auto;
-		padding: 5.5rem 1.5rem;
+		padding: 3rem 1.5rem;
 	}
 
 	h1 {
@@ -159,11 +101,12 @@ const { title, description = "Computer Science portfolio for Samuel Gonzalez" } 
 	}
 
 	h2 {
-		font-size: clamp(1.75rem, 3vw, 2.7rem);
-		line-height: 1.05;
-		margin-bottom: 2rem;
+		font-size: 1.35rem;
+		line-height: 1.2;
+		font-weight: 700;
+		letter-spacing: -0.01em;
+		margin-bottom: 1.75rem;
 		color: var(--ink);
-		letter-spacing: 0;
 	}
 
 	h3 {
@@ -178,21 +121,12 @@ const { title, description = "Computer Science portfolio for Samuel Gonzalez" } 
 	}
 
 	@media (max-width: 768px) {
-		.nav-container {
-			align-items: flex-start;
-			flex-direction: column;
-		}
-
-		.nav-links {
-			gap: 0.75rem;
-		}
-
 		h2 {
-			font-size: 1.8rem;
+			font-size: 1.35rem;
 		}
 
 		section {
-			padding: 4rem 1.25rem;
+			padding: 2.5rem 1.25rem;
 		}
 	}
 </style>

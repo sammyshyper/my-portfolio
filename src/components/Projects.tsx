@@ -24,8 +24,8 @@ const projectsData: Project[] = [
   },
   {
     id: 2,
-    title: "Orbit Chat Bot",
-    description: "A Discord bot I made for me and my friends. It serves as a AI-assistant for our servers. Runs on a Replit VM across 3+ servers serving 60+ members. Now implementing a routing agent orchestration layer for summarization, coding and research agents",
+    title: "Orbit Discord Agent",
+    description: "A Discord bot I made for me and my friends. It serves as a AI-assistant for our servers. Runs on a Replit VM across 3+ servers serving 60+ members. Now implementing a routing agent orchestration layer for summarization, coding and research agents.",
     technologies: ["Python", "Discord API", "OpenAI API"],
     privateRepo: true,
   },
@@ -60,7 +60,7 @@ export default function Projects() {
 
   return (
     <section id="projects">
-      <h2>Featured Projects</h2>
+      <h2>Projects</h2>
 
       <div className="filter-buttons">
         <button
@@ -116,6 +116,15 @@ export default function Projects() {
             </div>
           </div>
         ))}
+        <a
+          className="github-profile-card"
+          href="https://github.com/SammysHyper"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Visit Samuel Gonzalez on GitHub"
+        >
+          <img src="/logos/github.png" alt="" />
+        </a>
       </div>
     </section>
   );
